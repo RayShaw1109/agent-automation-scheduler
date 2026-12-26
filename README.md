@@ -21,4 +21,10 @@ Indie builders and small teams running agent fleets, automation pipelines, or sc
 ## Disclaimer
 Workflow guidance for learning purposes, originally rewritten from studied material. No guarantee of income, uptime, or business results. You remain responsible for your systems, credentials, data, and legal compliance.
 
+## Buy / Support
+
+This skill is proprietary and licensed for use only — ownership is not transferred. To purchase a license, email **leishao251@gmail.com** with the product name "Agent Automation Scheduler" and you will receive payment and delivery instructions. Derivative works are permitted under the proprietary license, subject to a 10% rights-holder share — see [`LICENSE-PROPRIETARY.md`](LICENSE-PROPRIETARY.md).
+
+购买授权请发邮件至 leishao251@gmail.com，注明产品名；专属授权、只授权使用，二次开发含 10% 权利方份额，见 LICENSE-PROPRIETARY.md。
+
 License: proprietary, use-only; derivative works subject to 10% rights-holder share — see `LICENSE-PROPRIETARY.md`. 专属授权，见 LICENSE-PROPRIETARY.md。
